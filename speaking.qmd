@@ -1,0 +1,31 @@
+---
+title: "Talks & workshops"
+---
+
+Selected presentations, workshops and other speaking engagements.
+
+::: {.pub-list}
+- Hardy, M. & Dearborn, J. (2026). A Trustworthy Internet Needs an Enduring Memory. Internet Society Pulse Research Week, Istanbul. <https://zenodo.org/records/24827187>
+- Dearborn, J. (2026). Who Will Steward Humanity's Public Data? Collective Global Stewardship for the Long Horizon. Harvard Law School Library Innovation Lab. <https://lil.law.harvard.edu/blog/2026/09/24/who-will-steward-humanity-s-public-data/>
+- Dearborn, J.  (Speaker). November 2025. Data Loss and Resilience. In Uncertain Futures, Shared Challenges: Protecting and Safeguarding Open Knowledge (session). GLAMWiki 2025, Lisbon. Online Workshop. Produced in collaboration with the Wikimedia Foundation. Co-panelists: Giovanna Fontenelle, Ilkay Holt, Revekka Kefalea, Jamie Flood, Dominic Byrd-McDevitt, Jasmin Ibrahim, Riham Abed-Ali. <https://meta.wikimedia.org/wiki/GLAM_Wiki_2025/Program/Uncertain_Futures_Shared_Challenges>
+- Dearborn, J. (Speaker). April 2024. Transforming Biodiversity Heritage Library Images with Structured Data on Commons (SDC). Produced in collaboration with the Wikimedia Foundation. Online Workshop.
+- Dearborn, J. (Speaker). May 2024. Data Manager Annual Report: Transforming BHL to Address Global Challenges. Presented at BHL 2023 Annual Meeting, Chicago Botanic Garden & Chicago Field Museum, Chicago, Illinois.
+- Dearborn, J. (Speaker). October 2023. Transforming Biodiversity Heritage Library Images - Data Modeling with OpenRefine (2023). Produced in collaboration with the Wikimedia Foundation, part of Wikimedia’s Image Description Month. Online Workshop.
+- Dearborn, J. (Speaker). April 2023. Data Manager Annual Report: Opportunities, Challenges, Next Steps (2023). Presented at BHL 2023 Annual Meeting, Muséum national d’Histoire naturelle, Paris, FR.
+- Dearborn, J. (Interviewer) & Leachman, S. November 17, 2022. Ask Me Anything with Siobhan Leachman, Independent Wikimedian. Biodiversity Heritage Library, BHL Metadata and Cataloging Committee Meeting.
+- Dearborn, J. (Presenter). April 2022. BHL Technical Project Management Playbook. Biodiversity Heritage Library, BHL Technical Team Meeting.
+- Dearborn, J. (Interviewer) & Brumfield, B. March 29, 2023. Ask Me Anything with Ben Brumfield, Founder of FromThePage. Biodiversity Heritage Library, Transcription Upload Tool Working Group Meeting.
+- Dearborn, J. (Interviewer) & Mika, K. September 27, 2022. Ask Me Anything with Katie Mika, Former BHL NDSR Resident and Data Services Librarian. Biodiversity Heritage Library, Transcription Upload Tool Working Group Meeting.
+- Dearborn, J. (Speaker). June 2022. Data Manager Annual Report: Mobilizing BHL Data for the Planet. Presented at The Society for the Preservation of Natural History Collections / BHL 2022 Annual Meeting, Edinburgh, Scotland. Virtual Presentation.
+- Dearborn, J. (Invited Speaker). 2022. Analyzing Biodiversity at Scale, Unifying Biodiversity Knowledge for a Planet in Peril. IA Library and Laboratories.  <https://archive.org/details/analyzing-biodiversity-literature-at-scale>
+- Dearborn, J. 2019. (Instructor) Digitizing Materials In-house with the Internet Archive TTScribe Machine [Training Workshop]. Peabody Essex Museum, Rowley, MA.
+- Ford, J., Svob, S., Price, R., & McKay, C. 2017. New Sources of Metadata: A Path for Opening-up Public Records for All. Presented at American Libraries Association Annual, Chicago, IL.
+- Amin, V., Dearborn, J., Schweiger, A. 2016. Removing Barriers to Access. Presented at Open Data Coordinator Summit, sponsored by the City of Boston, Department of Innovation and Technology, and the Boston Public Library, Boston, MA.
+- DeCesare, L., Ford, J., Hanrahan, D., Warnement, J. 2015. Curiosities at the Harvard Botany Libraries. Presented at U.S. in the World 30: Tangible Things: Harvard Collections in World History, Professor Laurel Ulrich, Harvard University, Cambridge, MA.
+- DeCesare, L., Ford, J., Hanrahan, D., Warnement, J. 2015. How Wardian Cases Revolutionized Early Botanical Trade. Presented at OEB 59: Plants and Human Affairs, Professor Charles Davis, Harvard University, Cambridge, MA.
+- Ford, J., Robson, C. 2015. Digitizing Collections at the Harvard University Herbaria. Presented at Freshman Seminar 41U: Museums, Professor James Hanken, Harvard University, Cambridge, MA.
+- DeCesare, L., Ford, J., Hanrahan, D., Warnement, J. 2014. Early Agriculture & Plants that Changed the World. Presented at OEB 59: Plants and Human Affairs, Professor Charles Davis, Harvard University, Cambridge, MA.
+- DeCesare, L., Ford, J., Wade, G., Warnement, J. 2014. The Origins of Collecting. Presented at Freshman Seminar 24P: Getting to Know Darwin, Professor Ned Friedmann, Harvard University, Cambridge, MA.
+- DeCesare, L., Ford, J., Wade, G., Warnement, J. 2013. Taxonomic Classification, Linnaeus, and Binomials. Presented at Culture and Belief 47: The Darwinian Revolution, Professor Janet Browne, Harvard University, Cambridge, MA.
+- Ford, J., Van Alstine, P., Benson, A. 2013. New Sources of Historical Astronomy Literature for the Astrophysics Data System (ADS). Panelist at Data Science for Librarians Project Wrap-up Event, Cambridge, MA.
+:::

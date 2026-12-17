@@ -1,0 +1,65 @@
+---
+pagetitle: "JJ Dearborn"
+---
+
+::::: {.hero}
+:::: {.intro}
+# JJ Dearborn
+
+::: {.role}
+Biodiversity informatics · Open science · Knowledge infrastructure
+:::
+
+::: {.lead}
+Librarian by training, researcher by nature, and advocate for open knowledge.
+:::
+
+I am interested in how knowledge can empower as many people as possible, and how we can ensure that it endures.
+
+::: {.horizon aria-hidden="true"}
+:::
+
+My work brings together biodiversity science, digital humanities and the stewardship of humanity's public knowledge.
+
+[More about me](about.qmd) · [Explore my research](research.qmd)
+::::
+
+<figure class="portrait">
+<img src="images/explorer.webp" alt="Historical illustration of a solitary traveller on a forest path beneath a pale celestial horizon.">
+<figcaption>Into the unknown.</figcaption>
+</figure>
+:::::
+
+## Areas of inquiry
+
+:::: {.inquiries}
+::: {.inquiry}
+### Biodiversity knowledge
+
+Recovering and connecting scientific observations dispersed across collections, literature and data systems.
+:::
+
+::: {.inquiry}
+### AI & knowledge discovery
+
+Recovering latent knowledge and hidden contributions with human-guided annotation and semantic technologies.
+:::
+
+::: {.inquiry}
+### Resilient infrastructure
+
+Designing open, interoperable and durable systems for the stewardship of knowledge.
+:::
+
+::: {.inquiry}
+### Global data stewardship
+
+Exploring governance, technological sovereignty and collective responsibility for the knowledge commons.
+:::
+::::
+
+## Current work
+
+Research Fellow, Harvard Library Innovation Lab · Strategic Advisor, Data Futures GmbH · 2nd Vice Chair, GBIF Budget Committee
+
+[Selected publications and outputs](publications.qmd) · [Talks and workshops](speaking.qmd)

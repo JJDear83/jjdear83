@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "JJ Dearborn"
+  navbar:
+    background: "#0c121c"
+    foreground: "#e5e9ef"
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+      - research.qmd
+      - href: publications.qmd
+        text: Publications
+      - speaking.qmd
+      - cv.qmd
+  search: true
+  page-footer:
+    left: "JJ Dearborn"
+    right: "[Colophon](colophon.qmd)"
+
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    toc: false
+    page-layout: article
+    lang: en

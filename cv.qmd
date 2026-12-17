@@ -1,0 +1,84 @@
+---
+title: "Curriculum vitae"
+---
+
+## Professional experience
+
+### 2026–Present — Fellow, Harvard Library Innovation Lab, Public Data Infrastructure R&D
+
+Conducts research on the long-term resilience, sustainability, and collective global stewardship of public data infrastructure, with a focus on technical and institutional governance frameworks.
+
+### 2025–Present — Strategic Advisor, Biodiversity & Open Science, Data Futures GmbH
+
+Advises on biodiversity knowledge infrastructure, open science systems, and long-term digital preservation across distributed institutional environments.
+
+### 2021–2025 — Secretariat & Data Manager, Biodiversity Heritage Library, Smithsonian Institution
+
+Led technical coordination, data governance, and programme delivery for a global biodiversity digital library consortium spanning a global network of over 80 institutions.
+
+### 2018–2020 — Strategic Digital Initiatives Consultant, Peabody Essex Museum, Phillips Library
+
+Led digitisation strategy and digital infrastructure development for archival and museum collections.
+
+### 2016–2017 — Product Owner & Data Librarian, Commonwealth of Massachusetts, Executive Office of Technology Services & Security
+
+Led development of statewide open data infrastructure and governance systems.
+
+### 2016 — Data Literacy Librarian, City of Boston, Department of Innovation & Technology
+
+Co-development of city-wide open data infrastructure and governance systems.
+
+### 2013–2016 — Digital Projects Librarian, Harvard University, Botany Libraries
+
+Led end-to-end digitisation workflows for library and archival botanical collections, including imaging, metadata capture, quality assurance, and repository integration.
+
+### 2013 — Data Librarian, Harvard-Smithsonian Center for Astrophysics, Wolbach Library
+
+Supported research data management workflows for astronomy datasets, including metadata preparation and repository deposit (Dataverse), alongside training in data literacy and research support.
+
+### 2012–2013 — Digital Collections Librarian, Biodiversity Heritage Library, Smithsonian Libraries & Archives
+
+Managed digitisation workflows in partnership with Internet Archive, including metadata QA, quality control, and coordination across distributed GLAM partners; delivered training on digitisation and open access practices.
+
+## Education
+
+- MS, Library and Information Science, Simmons College (2011)
+- BA, History, University of California, Los Angeles (2006)
+
+## Professional service & governance
+
+- 2026–present – Advisory Board, National Endowment For Humanities, Subject Spotter
+- 2026–present — Advisory Board, Public Data Project, Library Innovation Lab, Harvard University
+- 2025–present — 2nd Vice Chair, Budget Committee, Global Biodiversity Information Facility
+- 2025 –present – Member, International Partners for the Digital Extended Specimen (IPDES)
+- 2024–present — Additional Delegate, U.S. Node, Global Biodiversity Information Facility
+- 2024–2026 — Steering Committee, North America, Global Biodiversity Information Facility
+- 2024–2025 — Secretariat, Wikidata Working Group, Biodiversity Heritage Library
+- 2023–2025 — Technical Representative, Executive Committee, Biodiversity Heritage Library
+- 2023–2025 — Member, Digital Stewardship Committee, Smithsonian Institution
+- 2022–2025 — Associate Participant / BHL Node Manager, Global Biodiversity Information Facility
+- 2022–2024 — Chair, Transcription Upload Tool Working Group, Biodiversity Heritage Library
+- 2021–2025 — Chair / Scrum Master, Technical Team, Biodiversity Heritage Library
+- 2021–2025 — Secretariat, Metadata and Cataloging Committee, Biodiversity Heritage Library
+- 2021–2025 — Scrum Master, Global Names Collaboration, Biodiversity Heritage Library
+
+## Certifications & training
+
+- 2024 — Project Management Professional (PMP) Certification, Project Management Institute
+- 2023 — Contracting Officer Technical Representative 1 & 2 (COTR), Smithsonian Institution
+- 2022 — Wikidata Advanced Concepts Certificate, Wiki Edu
+- 2020 — Taxonomies and Controlled Vocabularies Certificate, American Society for Indexing
+- 2020 — Semantic Web Certificate, Semantic Web Company
+- 2020 — Semantic Integration Certificate, Semantic Web Company
+- 2020 — Knowledge Engineering Certificate, Semantic Web Company
+
+## Grants & sponsored support
+
+- AWS Open Data Sponsorship Program, Amazon Web Services – Ongoing since 2024
+Applicant. Provides in-kind infrastructure support for public data access (estimated value: $50,000+ per annum since 2024).
+- Massachusetts Growth Capital Corporation (MGCC) Small Business Grant – 2021
+Applicant. Received $25,000 to support digital infrastructure development.
+- Digital Commonwealth Digitization Grant, Massachusetts Board of Library Commissioners – 2018
+Applicant. To digitize and preserve glass plate negatives and archival collections. (value: $133,450)
+
+[Publications and outputs](publications.qmd) · [Talks & workshops](speaking.qmd)

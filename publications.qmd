@@ -1,0 +1,67 @@
+---
+title: "Publications & outputs"
+---
+
+A selection of scholarly publications, reports, conference contributions, technical documentation and data products.
+
+## Selected published works
+
+::: {.pub-list}
+- Dearborn J, Cornwell P, Simpson K, Kalfatovic M, Mozzherin D, Lamberty T, Sheffield C, Mfune M, Vershbow B (2026) Attribution Matters: Recovering Hidden Contributions through CARE-Aligned Annotation. Biodiversity Information Science and Standards 10: e223554. <https://doi.org/10.3897/biss.10.223554>
+- Dearborn, J. & Chapman, J. (2026). Global Stewardship of Public Data: A Research & Development Initiative for Resilient Public Data Infrastructure. Harvard Law School Library Innovation Lab. <https://lil.law.harvard.edu/blog/2026/09/01/global-data-stewardship-of-public-data/>
+- Dearborn, J., McCrabb, I., Cornwell, P., Isobel, A., & Simon, R. (2025). AI-assisted Annotation for Biodiversity Heritage Library Images. Living Data 2025, Bogotá, Colombia. Data Futures, GmbH. <https://doi.org/10.5281/zenodo.17792477>
+- Formel, S., Dearborn, J., Grant, S., Bloom, D., Sinou, C., Pearson, K., Kalfatovic, M., McFarland, K., Mayfield-Meyer, T., & Jennings, D. (2025, October 21). Mapping the Future: Examining 25 Years of U.S. Engagement in GBIF. Living Data 2025, Bogotá, Colombia. GBIF North America. <https://doi.org/10.5281/zenodo.17670692>
+- Formel, S., Dearborn, J., Benson, A., & Lewers, K. (2025). From Advocacy to Action: Microservices as a New Pathway for Biodiversity Data Capacity Building. TDWG 2025 Conference Proceedings, Biodiversity Information Standards (TDWG).
+- Kearney N, Trei K, Crowley B, Dearborn J, deVeer J, Funkhouser C, Herrmann E, Wragg R, Iggulden D (2025) A New Future for the Biodiversity Heritage Library: From Institutional Reliance to Global Resilience. Biodiversity Information Science and Standards 9: e179190. <https://doi.org/10.3897/biss.9.179190>
+- Paul, D. L., Thompson, C. W., Arroyo, L., Nuñez, G. B., Castro-Arellano, I., Colella, J. P., Cook, J. A., Cove, M. V., Dearborn, J., de la Sancha, N. U., Derieg, K., Dunnum, J. L., Ferguson, A. W., Fitzgerald, K., Foat, C., Frank, L. E., Galbreath, K., Gonzalez, D. F., Hawkins, R. K., … Soltis, P. S. (2025). Harnessing Natural History Collections for Collaborative Pandemic Preparedness. BioScience. <https://doi.org/10.1093/biosci/biaf035>
+- Dearborn, J. (2025, May). Biodiversity Heritage Library datasets now openly accessible on the Amazon Web Services cloud. Biodiversity Heritage Library. <https://blog.biodiversitylibrary.org/2024/11/bhl-datasets-now-openly-accessible-on-aws-cloud.htm>
+- Dearborn, J. (2025, May). Advancing BHL’s data for a sustainable future: Meet Tiago, our new Wikimedian-in-Residence. Biodiversity Heritage Library. <https://blog.biodiversitylibrary.org/2024/11/meet-tiago-bhl-wikimedian-in-residence.html>
+- Ferrante, R., Leachman, S., Cain, E., Trizna, M., & Dearborn, J. (2025, April 22). The Power of Community Science: How Smithsonian Volunpeers Transform Scientific Field notes. Biodiversity Heritage Library. <https://blog.biodiversitylibrary.org/2024/09/power-of-community-science-how-smithsonian-volunpeers-transform-scientific-field-notes.html>
+- Dearborn, J., Lichtenberg, M., Richard, J. M., deVeer, J., Trizna, M., & Mika, K. 2023. [Conference Proceeding] Unearthing the Past for a Sustainable Future: Extracting and Transforming Data in the Biodiversity Heritage Library for Climate Action. Biodiversity Information Science and Standards, 7. <https://doi.org/10.3897/biss.7.112436>
+- Dearborn, J., Kalfatovic, M., Merriman, K., Iggulden, D., Trei, K., & Herrmann, E. October 2023. [Conference Proceeding] Safeguarding Access to 500 Years of Biodiversity Data: Sustainability Planning for the Biodiversity Heritage Library. Biodiversity Information Standards, Hobart, Tasmania, Australia. <https://doi.org/10.3897/biss.7.112430>
+- Dearborn, June 2023. [Climate Change Fellowship] Liberating Data from the Smithsonian’s Pacific Ocean Biological Survey Program to Support the Sustainable Management of Marine Ecosystems.
+- Dearborn, J. April 2023. [Report] Unifying Biodiversity Knowledge for Life on a Sustainable Planet: A Wikimedia Projects White Paper. Distributed by Biodiversity Heritage Library, Smithsonian Libraries and Archives. <https://bhl.pubpub.org/>
+- Trizna, M., & Dearborn, J. June 2023. [Poster] AI Models Are Getting Better at Reading Handwriting, but How Can We Find Handwritten Text to Begin With?. 7th Annual Digital Data Conference, Leveraging Digital Data for Conservation, Ecology, Systematics, and Novel Biodiversity Research, Tempe, Arizona, United States of America. <https://doi.org/10.25573/data.23523495.v1>
+- Dearborn, J. (2024, May 6). Illuminating BHL’s dark data: Citizen scientists and AI unlock key biodiversity data in GBIF. Biodiversity Heritage Library. <https://blog.biodiversitylibrary.org/2023/11/illuminating-bhls-dark-data-citizen-scientists-ai-unlock-key-biodiversity-data-at-gbif.html>
+- Dearborn, J., & Siobhan, S. February 2023. [Blog] The Biodiversity Heritage Library is Round Tripping Persistent Identifiers with the Wikidata Query Service. Distributed by Diff, Wikimedia Foundation.
+- Dearborn, J., Funkhouser, C., Mika, K., Nakasone, S., & Ferrante, R. 2022. [Abstract Submission] Emerging Pathways for the Transcription of Scientific Field Notes. CLIR 2022 Digitizing Hidden Collections Symposium, Baltimore, Maryland, United States of America.
+- Dearborn, J., & Mika, K. June 5, 2022. [Poster] Extracting Expedition Log Data Found in the Biodiversity Heritage Library. Through the Door and Through the Web: Releasing the Power of Natural History Collections Onsite and Online, Edinburgh, Scotland, United Kingdom: Society for the Preservation of Natural History Collections (SPNHC). <https://doi.org/10.5281/zenodo.6593457>
+- Dearborn, J. December 3, 2020. [Blog] The Untold Story of Virginia and José Correia: Scientific Explorers in Search of Rare Birds. Biodiversity Heritage Library. <https://blog.biodiversitylibrary.org/2020/12/virginia-and-jose-correia.html>
+- Dearborn, J. February 26, 2015. [Blog] Documenting the Flora of the Nation’s First Urban Park System. Biodiversity Heritage Library. <https://blog.biodiversitylibrary.org/2015/02/imls-metropark.html>
+- Ford, J. December 8, 2012. [Blog] Lepidoptera Love: Nabokov’s Untold Story. Harvard University, Ernst Mayr Library. <https://blog.biodiversitylibrary.org/2012/12/lepidoptera-love-nabokovs-untold-story.html>
+:::
+
+## Policy & technical documentation
+
+::: {.pub-list}
+- Dearborn, J., Giasullo, B., McKinley, E., Missell, B., Pilsk, S., 2024. Monographic Series & Sub-series Policy: Guidelines and best practices for handling complex bibliographic series scenarios in BHL. Distributed by the BHL Metadata and Cataloging Committee, Biodiversity Heritage Library. <https://s.si.edu/MonoSeriesPolicy>
+- Dearborn, J., deVeer, J., Ferrante, R., Lynch, S., Rielinger, D.,  Hall, K., Lichtenberg, M., Warnement, J. September 2023. Uploading Transcriptions to BHL: How to contribute your institutions’ transcription files to the BHL website. Distributed by the BHL Transcription Upload Tool Working Group, Biodiversity Heritage Library. <https://s.si.edu/bhltranscriptions>
+- Dearborn, J., Daniel E. 2023, August. Dividing items: IA Transclusion Contents Editor. Distributed by the BHL Metadata and Cataloging Committee, Biodiversity Heritage Library. <https://s.si.edu/transclusion>
+- Dearborn, J., deVeer, J., Ferrante, R., Lynch, S., Rielinger, D.,  Hall, K., Lichtenberg, M., Warnement, J. 2023, June. Allowable Mark-up Policy. Distributed by the BHL Transcription Upload Tool Working Group, Biodiversity Heritage Library.
+- Dearborn, J., deVeer, J., Ferrante, R., Lynch, S., Rielinger, D.,  Hall, K., Lichtenberg, M., Warnement, J. Transcription Platform Comparison Chart.  (2023, March) Distributed by the BHL Transcription Upload Tool Working Group, Biodiversity Heritage Library.
+- Crowley, B., Dearborn, J.2023, March. Data Disclaimer. Distributed by the BHL Technical Team, Biodiversity Heritage Library.
+- Dearborn, J., et.al. .2023, April. BHL Metadata Requirements, Partner Metadata Requirements for Established Digitization Workflows, Distributed by BHL Metadata and Cataloging Committee , Biodiversity Heritage Library. s.si.edu/bhlmetadatareqs
+- Dearborn, J. 2023, February. Digitization Workflow Decision Map.  Distributed by BHL Metadata and Cataloging Committee (BHL-METACAT), Biodiversity Heritage Library.
+- Dearborn, J. (2020, Dec) PEM Digital Imaging Standards.  Phillips Library, Peabody Essex Museum
+- Dearborn, J. (2019, October) PEM Digital Metadata Standards.Phillips Library, Peabody Essex Museum
+- Dearborn, J.  (2019, December).TTScribe: A How To Guide. Phillips Library, Peabody Essex Museum.
+:::
+
+## Digital & data products
+
+::: {.pub-list}
+- Dearborn, Jacqueline J.,  Lichtenberg, Mike., Richard, Joel, Biodiversity Heritage Library Data Flows. [Diagram] 2023, March. Biodiversity Heritage Library. <https://doi.org/10.25573/data.25047434.v1> 2023
+- Biodiversity Heritage Library Open Data Collection. 2022, November. [Data Collection] Smithsonian Figshare.
+- Richard, Joel and Dearborn, Jacqueline J. 2022. [Dataset] BHL Optical Character Recognition (OCR) - Full Text Export (new). Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21422193.V4>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] BHL-hosted BibTeX Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081478.V2>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] BHL-hosted Knowledge Bases And Related Tools (KBART) Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081727.V1>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] BHL-hosted Metadata Object Description Schema (MODS) XML Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21082192.V1>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] BHL-hosted RIS Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081925.V1>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] BHL-hosted Tab-Separated (TSV) Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081922.V1>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] Complete BHL BibTeX Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081547.V1>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] Complete BHL Metadata Object Description Schema (MODS) XML Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081526.V1>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] Complete BHL RIS Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081664.V1>. 2022
+- Dearborn, Jacqueline J. and Lichtenberg, Mike. 2022. [Dataset] Complete BHL Tab-Separated (TSV) Data Export. Distributed by Washington, DC: Smithsonian Libraries and Archives. <https://doi.org/10.25573/DATA.21081739.V1>. 2022
+- Ford, J. 2019 [Digital Collection] Frank Cousins Collection of Glass Plate Negatives. Distributed by Boston, MA: Digital Commonwealth 2019
+- DeCesare, L, Ford, J., Nishimoto, K, Robson, C., 2015 [Digital Collection] Archives and Specimens from the Boston Metropolitan Park Flora. 2015
+:::

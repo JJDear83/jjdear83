@@ -1,0 +1,9 @@
+---
+title: Colophon
+---
+
+This website is built with Quarto, using Markdown, HTML and CSS. Its design draws on the history of scientific exploration and natural history illustration.
+
+The three historical illustrations were supplied by JJ Dearborn. Complete source citations, creator details and rights statements should be added before public launch.
+
+The website is designed to be portable and independently maintained.

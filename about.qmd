@@ -1,0 +1,21 @@
+---
+title: About
+---
+
+<figure class="archive-plate">
+<img src="images/woodland.webp" alt="Historical print showing a wooded landscape with visitors on a path beside a river.">
+</figure>
+
+I am a biodiversity informatics researcher, open science strategist and information scientist with over fifteen years of experience working across museums, libraries, government and international scientific collaborations.
+
+My interests span biodiversity informatics, digital humanities, and open knowledge infrastructure, particularly how historical textual records can be transformed into structured, reusable knowledge.
+
+I am a Research Fellow at the Harvard Library Innovation Lab, where I investigate the long-term resilience and collective stewardship of public data infrastructure. As Strategic Advisor at Data Futures GmbH, I work on the design, governance and funding of next-generation biodiversity information systems.
+
+Previously, I served as Secretariat and Data Manager for the Biodiversity Heritage Library at the Smithsonian Institution, coordinating data management and technical strategy across its global network of partner institutions.
+
+I am a librarian by training and hold a master's degree in Library and Information Science from Simmons College and a bachelor's degree in History from UCLA.
+
+My mission is to safeguard, advance and unify biodiversity knowledge to support global research and life on a sustainable planet.
+
+[Research interests](research.qmd) · [Curriculum vitae](cv.qmd)

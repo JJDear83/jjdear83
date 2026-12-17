@@ -1,0 +1,29 @@
+---
+title: Research
+---
+
+My research explores two connected challenges: how to recover and unify knowledge that is fragmented or hidden, and how to steward that knowledge for the long horizon.
+
+<figure class="archive-plate">
+<img src="images/mangrove.webp" alt="An archival monochrome illustration of mangrove trees with exposed intertwined roots.">
+</figure>
+
+## Unifying biodiversity knowledge
+
+Connecting historical literature, field records, natural history specimens and scientific observations through shared standards, persistent identifiers and open infrastructure.
+
+## AI-assisted knowledge discovery
+
+Investigating human-in-the-loop annotation, historical text recognition, named entity recognition and semantic enrichment to recover overlooked observations, hidden contributors and provenance from historical records.
+
+## Resilient public data infrastructure
+
+Examining how technical dependencies, operational capacity, funding, expertise and institutional arrangements affect the resilience of public data infrastructure. Designing methods and decision-support tools that help identify vulnerabilities and opportunities for intervention.
+
+## Collective global stewardship
+
+Exploring distributed governance and preservation models that enable stewardship of the knowledge commons across institutions, jurisdictions and generations.
+
+## Approaches and standards
+
+IIIF · W3C Web Annotation · OCFL · FAIR and CARE · Linked data · Persistent identifiers · Digital extended specimens · Human-in-the-loop validation
